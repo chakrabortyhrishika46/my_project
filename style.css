@@ -1,0 +1,218 @@
+/*importing google fonts*/
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+
+}
+
+:root {
+    /*colors*/
+    --white-color:#fff;
+    --dark-color:#252525;
+    --primary-color:#3b141c;
+    --secondary-color:#f3961c;
+    --light-pink-color:#faf4f5;
+    --medium-grey-color:#ccc;
+
+    /*font size*/
+    --font-size-s: 0.9rem;
+    --font-size-n: 1rem;
+    --font-size-m: 1.12rem;
+    --font-size-l: 1.5rem;
+    --font-size-xl: 2rem;
+    --font-size-xxl: 2.3rem;
+
+    /*font weight*/
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    /*border radius*/
+    --border-radius-s: 8px;
+    --border-radius-m: 30px;
+    --border-radius-circle: 50%;
+    
+    /*site max width*/
+    --site-max-width: 1300px;
+
+}
+
+/* stylimgs for the whole site*/
+
+ul {
+ list-style-type: none;
+}
+
+a {
+text-decoration: none;
+}
+
+button{
+
+    cursor: pointer;
+    border: none;
+    background: none;
+
+}
+
+img {
+
+    width:100%;
+}
+.section-content{
+
+    margin: 0 auto;
+    padding: 0 20px;
+    max-width: var(--site-max-width);
+}
+/*navbar styling*/
+
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 5;
+background:var(--primary-color) ;
+}
+
+header .navbar{
+
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .nav-logo{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+.navbar .nav-logo p{
+    font-size: 3rem;
+}
+.navbar .nav-logo .logo-text{
+
+    color: var(--white-color);
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
+}
+
+.navbar .nav-menu{
+    display: flex;
+    align-items: center;
+    gap:10px;
+    
+}
+
+.navbar .nav-menu .nav-link {
+    padding: 10px 18px;
+    color: var(--white-color);
+    font-size: var(--font-size-m);
+    transition: 0.3s ease;
+
+}
+
+.navbar .nav-menu .nav-link:hover{
+    color: var(--primary-color);
+    background: var(--secondary-color);
+    border-radius: var(--border-radius-m);
+}
+
+.hero-section{
+    width: 100%;
+    min-height: 100vh;
+    background: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.hero-section .section-content{
+    width: 50%;
+    margin: 4rem;
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    color:var(--white-color);
+    justify-content: space-between;
+}
+
+.hero-section .hero-details h2 {
+font-size: 3rem;
+color:var(--secondary-color);
+font-family: "miniver", sans-serif;
+}
+
+.hero-section .hero-details h3 {
+margin-top: 8px; 
+font-size: var(--font-size-xl);
+font-weight: var(--font-weight-semibold);
+}
+.hero-section .hero-details p{
+    margin: 24px 0 40px;
+    font-size: var(--font-size-m);
+}
+.hero-section .hero-details .button1 {
+    padding: 10px 26px;
+    border: 2px solid transparent;
+    color:var(--primary-color);
+    border-radius:var(--border-radius-m);
+    background: var(--secondary-color);
+    font-weight: var(--font-weight-medium);
+    transition: 0.3S ease;
+}
+.hero-section .hero-details .button2 {
+    padding: 10px 26px;
+    border: 2px solid var(--white-color);
+    color:var(--white-color);
+    border-radius:var(--border-radius-m);
+    background: var(--primary-color);
+    font-weight: var(--font-weight-medium);
+    transition: 0.3S ease;
+}
+
+.hero-section .hero-details .buttons :hover,
+.hero-section .hero-details .contact-us:hover{
+    color:var(--white-color);
+    border-color: var(--white-color);
+    background: transparent;
+}
+.hero-section .hero-details .contact-us:hover{
+    color:var(--white-color);
+    border-color: var(--primary-color);
+    background:var(--secondary-color);
+
+}
+
+.hero-section .hero-image-wrapper{ 
+    width: 50%;
+    margin: 5rem;
+}
+
+@media screen and(max-width:900px) {
+    .navbar .nav-menu{
+        display: block;
+        position: fixed;
+        left:0 ;
+        top: 0;
+        width:300px ;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 100px;
+        background :var(--white-color);
+
+    }
+    .navbar .nav-menu .nav-link{
+        color: var(--dark-color);
+        display: block;
+        margin-top: 17px;
+        font-size: var(--font-size-l);
+    }
+}
+    
